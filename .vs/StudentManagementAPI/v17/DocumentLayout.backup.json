@@ -1,0 +1,109 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\My Codes\\DOT NET CORE WEP API\\Task_2\\StudentManagementAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{650C36D7-8861-4A27-AD36-AC08D8CFC30B}|StudentManagementAPI\\StudentManagementAPI.csproj|d:\\my codes\\dot net core wep api\\task_2\\studentmanagementapi\\studentmanagementapi\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650C36D7-8861-4A27-AD36-AC08D8CFC30B}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650C36D7-8861-4A27-AD36-AC08D8CFC30B}|StudentManagementAPI\\StudentManagementAPI.csproj|d:\\my codes\\dot net core wep api\\task_2\\studentmanagementapi\\studentmanagementapi\\models\\studentsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650C36D7-8861-4A27-AD36-AC08D8CFC30B}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\models\\studentsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650C36D7-8861-4A27-AD36-AC08D8CFC30B}|StudentManagementAPI\\StudentManagementAPI.csproj|d:\\my codes\\dot net core wep api\\task_2\\studentmanagementapi\\studentmanagementapi\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650C36D7-8861-4A27-AD36-AC08D8CFC30B}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650C36D7-8861-4A27-AD36-AC08D8CFC30B}|StudentManagementAPI\\StudentManagementAPI.csproj|d:\\my codes\\dot net core wep api\\task_2\\studentmanagementapi\\studentmanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{650C36D7-8861-4A27-AD36-AC08D8CFC30B}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{650C36D7-8861-4A27-AD36-AC08D8CFC30B}|StudentManagementAPI\\StudentManagementAPI.csproj|d:\\my codes\\dot net core wep api\\task_2\\studentmanagementapi\\studentmanagementapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{650C36D7-8861-4A27-AD36-AC08D8CFC30B}|StudentManagementAPI\\StudentManagementAPI.csproj|solutionrelative:studentmanagementapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "departmentsController.cs",
+              "DocumentMoniker": "D:\\My Codes\\DOT NET CORE WEP API\\Task_2\\StudentManagementAPI\\StudentManagementAPI\\Controllers\\departmentsController.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Controllers\\departmentsController.cs",
+              "ToolTip": "D:\\My Codes\\DOT NET CORE WEP API\\Task_2\\StudentManagementAPI\\StudentManagementAPI\\Controllers\\departmentsController.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Controllers\\departmentsController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAA9wC8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T10:50:44.119Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\My Codes\\DOT NET CORE WEP API\\Task_2\\StudentManagementAPI\\StudentManagementAPI\\Program.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Program.cs",
+              "ToolTip": "D:\\My Codes\\DOT NET CORE WEP API\\Task_2\\StudentManagementAPI\\StudentManagementAPI\\Program.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T10:48:19.223Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "studentsModel.cs",
+              "DocumentMoniker": "D:\\My Codes\\DOT NET CORE WEP API\\Task_2\\StudentManagementAPI\\StudentManagementAPI\\Models\\studentsModel.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Models\\studentsModel.cs",
+              "ToolTip": "D:\\My Codes\\DOT NET CORE WEP API\\Task_2\\StudentManagementAPI\\StudentManagementAPI\\Models\\studentsModel.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Models\\studentsModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T09:28:57.734Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "studentsController.cs",
+              "DocumentMoniker": "D:\\My Codes\\DOT NET CORE WEP API\\Task_2\\StudentManagementAPI\\StudentManagementAPI\\Controllers\\studentsController.cs",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\Controllers\\studentsController.cs",
+              "ToolTip": "D:\\My Codes\\DOT NET CORE WEP API\\Task_2\\StudentManagementAPI\\StudentManagementAPI\\Controllers\\studentsController.cs",
+              "RelativeToolTip": "StudentManagementAPI\\Controllers\\studentsController.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAAAqwIIAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-26T09:25:23.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\My Codes\\DOT NET CORE WEP API\\Task_2\\StudentManagementAPI\\StudentManagementAPI\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "StudentManagementAPI\\appsettings.Development.json",
+              "ToolTip": "D:\\My Codes\\DOT NET CORE WEP API\\Task_2\\StudentManagementAPI\\StudentManagementAPI\\appsettings.Development.json",
+              "RelativeToolTip": "StudentManagementAPI\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAB3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-26T09:23:14.967Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
